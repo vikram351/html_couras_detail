@@ -1,0 +1,1 @@
+# html_couras_detail
